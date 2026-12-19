@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" font-family="Arial, sans-serif" fill="#fff"><rect width="960" height="306" rx="16" fill="#0b0b0f"/>
+<style>@media(prefers-reduced-motion:no-preference){.spark{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-540}}}</style>
+<g fill="none" stroke="#ff7112"><g id="edge"><path d="M14 0v118l-190 190" opacity="0.9"/><path d="M21 0v116l-190 190" opacity="0.865"/><path d="M28 0v114l-190 190" opacity="0.8300000000000001"/><path d="M35 0v112l-190 190" opacity="0.795"/><path d="M42 0v110l-190 190" opacity="0.76"/><path d="M49 0v108l-190 190" opacity="0.725"/><path d="M56 0v106l-190 190" opacity="0.69"/><path d="M63 0v104l-190 190" opacity="0.655"/><path d="M70 0v102l-190 190" opacity="0.62"/><path d="M77 0v100l-190 190" opacity="0.585"/><path d="M84 0v98l-190 190" opacity="0.55"/><path d="M91 0v96l-190 190" opacity="0.515"/><path d="M98 0v94l-190 190" opacity="0.48"/><path d="M105 0v92l-190 190" opacity="0.44499999999999995"/><path d="M112 0v90l-190 190" opacity="0.41"/><path d="M119 0v88l-190 190" opacity="0.375"/><path d="M126 0v86l-190 190" opacity="0.33999999999999997"/><path d="M133 0v84l-190 190" opacity="0.30499999999999994"/><path d="M140 0v82l-190 190" opacity="0.2699999999999999"/><path d="M147 0v80l-190 190" opacity="0.235"/><path d="M154 0v78l-190 190" opacity="0.19999999999999996"/><path d="M161 0v76l-190 190" opacity="0.16499999999999992"/><path d="M168 0v74l-190 190" opacity="0.13"/><path d="M175 0v72l-190 190" opacity="0.09499999999999997"/><path class="spark" stroke="#ffc071" stroke-width="2" stroke-dasharray="42 498" d="M56 0v106l-180 180"/></g><use href="#edge" transform="translate(960 306) rotate(180)"/></g>
+<g transform="translate(242 79) scale(.503)">
+  <g transform="translate(0 0) scale(0.2)"><defs><linearGradient id="tboi" x2="0" y2="1"><stop offset="0" stop-color="#FFA01A"/><stop offset="0.5" stop-color="#FF7112"/><stop offset="1" stop-color="#E84708"/></linearGradient></defs>
+  <path fill="url(#tboi)" d="M0 0H520L600 80L680 0H1200L968 232H864L792 304V520L720 592V276L808 188H952L1080 60H744L664 140V664L600 728L536 664V140L456 60H120L248 188H392L480 276V592L408 520V304L336 232H232Z"/>
+  <path fill="#FFF" d="M14.485 6H517.515L600 88.485L682.485 6H1185.515L1175.515 16H686.627L600 102.627L513.373 16H24.485Z
+    M414 428L424 438V513.373L474 563.373V577.515L414 517.515Z
+    M786 428L776 438V513.373L726 563.373V577.515L786 517.515Z
+    M542 506L552 516V657.373L600 705.373L648 657.373V516L658 506V661.515L600 719.515L542 661.515Z"/></g>
+  <g transform="translate(282 19) scale(1)"><path fill="#FFF" fill-rule="evenodd" d="M12 8L20 0H32V21H58V39H32V70L38 76H58V94H29L12 77V39H0V21H12Z
+    M79 8L87 0H99V21H125V39H99V70L105 76H125V94H96L79 77V39H67V21H79Z
+    M155 21H198L215 38V77L198 94H155L138 77V38ZM158 45V70L164 76H189L195 70V45L189 39H164Z
+    M224 21H248L264 42L280 21H304L276 57L304 94H280L264 72L248 94H224L252 57Z
+    M358 8L366 0H378V21H404V39H378V70L384 76H404V94H375L358 77V39H346V21H358Z
+    M434 21H475L492 38V65H437V71L443 77H489V87L482 94H434L417 77V38ZM437 44V50H472V44L466 38H443Z
+    M522 21H560L576 37V48H556V45L550 39H531L525 45V70L531 76H550L556 70V67H576V78L560 94H522L505 77V38Z
+    M591 0H611V27L617 21H648L665 38V94H645V45L639 39H619L611 47V94H591Z"/>
+  <path fill="#FF7112" d="M315 74H335V88L329 94H315Z"/></g>
+</g>
+<g text-anchor="middle"><text x="480" y="208" font-size="28" font-weight="bold">Engineering-first. Research-driven. Founder-led.</text>
+<text x="480" y="250" fill="#ffa01a" font-size="19" letter-spacing="3">INDEPENDENT ENGINEERING  /  APPLIED R&amp;D</text></g></svg>

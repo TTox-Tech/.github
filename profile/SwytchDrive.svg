@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" font-family="Arial, sans-serif" fill="#fff"><rect x="1" y="1" width="898" height="104" rx="14" fill="#101014" stroke="#38383e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SwytchDrive" x="24" y="21" width="64" height="64">
+  <path fill="#EFECE7" fill-rule="evenodd" d="M4 16H60V48H4Z M8 20H56V44H8Z"/>
+  <rect x="14" y="30" width="12" height="4" fill="#EFECE7"/>
+  <rect x="36" y="24" width="16" height="16" fill="#F29424"/>
+</svg>
+<text x="112" y="45" font-size="32" font-weight="bold">SwytchDrive</text><text x="112" y="78" fill="#c9c9d0" font-size="26">Google Drive account transfers · Pre-alpha</text>
+ <path d="M837 66l26-26m-24 0h24v24" stroke="#ff7112" stroke-width="3" fill="none"/></svg>
