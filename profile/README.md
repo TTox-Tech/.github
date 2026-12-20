@@ -8,7 +8,7 @@
 
 <a name="expertise"></a>
 
-## ![Expertise](./expertise.svg)
+## <img src="./index-01.svg" width="38" alt=""> Expertise
 
 <details>
 <summary><strong>Forward deployed engineering</strong></summary>
@@ -66,26 +66,26 @@ We build tools for repetitive work across many repositories and accounts. Chitra
 
 <a name="open-source"></a>
 
-## ![Open source](./open-source.svg)
+## <img src="./index-02.svg" width="38" alt=""> Open source
 
-[![SwytchDrive — Google Drive account transfers · Pre-alpha](./SwytchDrive.svg)](https://github.com/TTox-Tech/SwytchDrive)
+[![SwytchDrive — Agentic multi-cloud migration · Pre-alpha](./SwytchDrive-v2.svg)](https://github.com/TTox-Tech/SwytchDrive)
 
-[![SoniX.Pro — Shape Linux audio with EQ and device routing](./SoniX.Pro.svg)](https://github.com/TTox-Tech/SoniX.Pro)
+[![SoniX.Pro — Linux audio EQ and routing](./SoniX.Pro-v2.svg)](https://github.com/TTox-Tech/SoniX.Pro)
 
-[![C0nX0le — Android game controller and trackpad for PC](./C0nX0le.svg)](https://github.com/TTox-Tech/C0nX0le)
+[![C0nX0le — Android gamepad and PC trackpad](./C0nX0le-v2.svg)](https://github.com/TTox-Tech/C0nX0le)
 
-[![ChitraGit — Browse and sync local Git archives from the terminal](./ChitraGit.svg)](https://github.com/TTox-Tech/ChitraGit)
+[![ChitraGit — Git archive browser and sync](./ChitraGit-v2.svg)](https://github.com/TTox-Tech/ChitraGit)
 
-[![TToxThemes — Explore desktop themes for KDE Plasma and XFCE](./TToxThemes.svg)](https://github.com/TTox-Tech/TToxThemes)
+[![TToxThemes — KDE Plasma and XFCE themes](./TToxThemes-v2.svg)](https://github.com/TTox-Tech/TToxThemes)
 
 [Browse all public repositories ↗](https://github.com/orgs/TTox-Tech/repositories?type=public)
 
 <a name="connect"></a>
 
-## ![Connect](./connect.svg)
+## <img src="./index-03.svg" width="38" alt=""> Connect
 
 **Trideev Ganguly** · Founder and engineer
 
 [Website](https://ttox.tech/#ttoxtech) · [GitHub](https://github.com/MrCh0p808) · [LinkedIn](https://www.linkedin.com/in/trideev-ganguly/) · [contact@ttox.tech](mailto:contact@ttox.tech)
 
-![](./line.svg)
+![Loop - research, build, refine.](./loop-v4.svg)
