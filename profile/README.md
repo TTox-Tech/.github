@@ -1,15 +1,19 @@
-[![TTox.Tech — Engineering-first. Research-driven. Founder-led.](./hero.svg)](https://ttox.tech/#ttoxtech)
+[![TTox.Tech](./hero.svg)](https://ttox.tech/#ttoxtech)
 
 <p align="center">
 <a href="#expertise">Expertise</a> &nbsp; / &nbsp; <a href="#open-source">Open source</a> &nbsp; / &nbsp; <a href="#connect">Connect</a>
 </p>
 
-**TTox.Tech** is an independent engineering practice founded by [Trideev Ganguly](https://github.com/MrCh0p808) in India. We build and operate software for clients and research how security hardware can keep working when the power goes out.
+**Independent engineering & applied R&D** by [Trideev Ganguly](https://github.com/MrCh0p808).
 
-## Expertise
+<a name="expertise"></a>
+
+## ![Expertise](./expertise.svg)
 
 <details>
 <summary><strong>Forward deployed engineering</strong></summary>
+
+![](./focus0.svg)
 
 We work alongside the people who run a service, follow a task from start to finish and stay involved after deployment. The first question is where the work slows down.
 
@@ -18,12 +22,16 @@ We work alongside the people who run a service, follow a task from start to fini
 <details>
 <summary><strong>Distributed systems</strong></summary>
 
+![](./focus1.svg)
+
 What happens when two people book the same slot? We design services around competing requests, retries and payment records that have to agree.
 
 </details>
 
 <details>
 <summary><strong>Applied AI</strong></summary>
+
+![](./focus2.svg)
 
 A shopkeeper can photograph a supplier’s price list and review the extracted numbers before updating the ledger. We put human review where a wrong prediction costs money.
 
@@ -32,12 +40,16 @@ A shopkeeper can photograph a supplier’s price list and review the extracted n
 <details>
 <summary><strong>Security and privacy</strong></summary>
 
+![](./focus3.svg)
+
 We limit what each tool can access. In SwytchDrive, a policy checks each cloud operation before it runs, and the original files stay in place.
 
 </details>
 
 <details>
 <summary><strong>Embedded systems and hardware research</strong></summary>
+
+![](./focus4.svg)
 
 Our research asks which security functions a device can maintain locally when mains power fails, and how long it can keep them running.
 
@@ -46,11 +58,15 @@ Our research asks which security functions a device can maintain locally when ma
 <details>
 <summary><strong>Developer tools and cloud operations</strong></summary>
 
+![](./focus5.svg)
+
 We build tools for repetitive work across many repositories and accounts. ChitraGit brings local Git archives into one terminal view so developers can inspect and sync them.
 
 </details>
 
-## Open source
+<a name="open-source"></a>
+
+## ![Open source](./open-source.svg)
 
 [![SwytchDrive — Google Drive account transfers · Pre-alpha](./SwytchDrive.svg)](https://github.com/TTox-Tech/SwytchDrive)
 
@@ -64,7 +80,9 @@ We build tools for repetitive work across many repositories and accounts. Chitra
 
 [Browse all public repositories ↗](https://github.com/orgs/TTox-Tech/repositories?type=public)
 
-## Connect
+<a name="connect"></a>
+
+## ![Connect](./connect.svg)
 
 **Trideev Ganguly** · Founder and engineer
 

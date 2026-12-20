@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="64" viewBox="0 0 540 64" font-family="Arial,sans-serif" fill="#fff"><style>@media(prefers-reduced-motion:no-preference){
+.run{animation:run 4s linear infinite}.beat{animation:beat 2s ease-in-out alternate infinite}.bar{animation:bar 1s ease-in-out infinite alternate;transform-origin:center;transform-box:fill-box}
+.enter{animation:enter 1.2s both}.wipe{animation:wipe 1.45s both}.glow{animation:glow 6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-120}}
+@keyframes beat{from{opacity:.27}to{opacity:1}}
+@keyframes bar{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}
+@keyframes wipe{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes glow{to{transform:translateX(1400px)}}
+}</style><rect width="540" height="64" fill="#111114" rx="7"/><g stroke="#d7d9df" fill="none"><path d="M0 32H248V12L270 4L292 12V32L270 58L248 32" opacity=".3"/><path class="run" pathLength="100" stroke-dasharray="9 111" stroke-width="2" style="animation-delay:-0.0s" d="M0 32H248V12L270 4L292 12V32L270 58L248 32"/></g><g stroke="#d7d9df" fill="none"><path d="M292 32H540" opacity=".3"/><path class="run" pathLength="100" stroke-dasharray="9 111" stroke-width="2" style="animation-delay:-0.43s" d="M292 32H540"/></g><circle cx="0" cy="32" r="3" fill="#ff8120" class="beat" style="animation-delay:-0.0s"/><circle cx="270" cy="4" r="3" fill="#ff8120" class="beat" style="animation-delay:-0.35s"/><circle cx="292" cy="12" r="3" fill="#ff8120" class="beat" style="animation-delay:-0.7s"/><circle cx="270" cy="58" r="3" fill="#ff8120" class="beat" style="animation-delay:-1.0499999999999998s"/><circle cx="248" cy="32" r="3" fill="#ff8120" class="beat" style="animation-delay:-1.4s"/><circle cx="292" cy="32" r="3" fill="#ff8120" class="beat" style="animation-delay:-1.75s"/></svg>
